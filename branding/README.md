@@ -45,7 +45,9 @@ Use official variants instead of recoloring or redrawing the artwork. Retain the
 
 ## License
 
-The visual assets in this directory are governed by the [HermesBaby Brand Asset License](LICENSE.md), version `2026-12-26-1`, identifier `LicenseRef-HermesBaby-Brand-2026-12-26-1`. No source-code license applies to these assets merely because they are part of an open-source project.
+All artwork in this directory is designated exclusively as the visual identity of the HermesBaby organization. It may be used to identify, reference, document or promote that organization, including within project documentation, but must not be used as the visual identity of a different organization, project, product or service without prior written permission.
+
+The visual assets in this directory are governed by the [HermesBaby Brand Asset License](LICENSE.md), version `2026-12-26-2`, identifier `LicenseRef-HermesBaby-Brand-2026-12-26-2`. No source-code license applies to these assets merely because they are part of an open-source project.
 
 The SVG files contain license metadata. The PNG includes textual license information; the ICO is accompanied by a license sidecar.
 
