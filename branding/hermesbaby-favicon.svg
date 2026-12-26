@@ -17,10 +17,9 @@
     <path d="M17 17H10L4 22" fill="none" stroke="#382c29" stroke-width="4"/>
     <path d="M17 17H10L4 22" fill="none" stroke="#c6ccca" stroke-width="1.6"/>
     <path d="M19 21H52Q55 21 56 26L61 48Q62 55 56 55H12Q7 55 8 49L12 27Q13 21 19 21Z" fill="#cf6b3b"/>
-    <path d="M18 22H53L56 33H14Z" fill="#dc7947" stroke="none"/>
     <path d="M28 22H42L48 26Q42 32 35 32Q28 32 22 26Z" fill="#382c29" stroke="none"/>
     <path d="M29 27L35 30L41 27M35 23V30" fill="none" stroke="#f3eee1" stroke-width="1.7"/>
-    <path d="M15 35H54Q56 35 56 38L58 49Q58 51 55 51H13Q11 51 12 48L13 38Q13 35 15 35Z" fill="#302d2b" stroke="none"/>
+    <path d="M15 35H54Q56 35 56 38L58 49Q58 51 55 51H13Q11 51 12 48L13 38Q13 35 15 35Z" fill="#382c29" stroke="none"/>
   </g>
   <g fill="#f3eee1">
     <rect x="16" y="37" width="6" height="5" rx="1.1"/>

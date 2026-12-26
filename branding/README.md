@@ -11,20 +11,34 @@ The orange Hermes Baby portable typewriter represents the HermesBaby organizatio
 | [hermesbaby-logo.svg](hermesbaby-logo.svg) | Authoritative master artwork, with outlined lettering |
 | [hermesbaby-logo.png](hermesbaby-logo.png) | 1024 × 1024 transparent PNG for GitHub organization avatars and raster-only applications |
 | [hermesbaby-favicon.svg](hermesbaby-favicon.svg) | Simplified, scalable icon for small UI elements and websites |
+| [hermesbaby-favicon-16.svg](hermesbaby-favicon-16.svg) | Pixel-aligned source for the 16 × 16 favicon |
 | [hermesbaby-favicon.ico](hermesbaby-favicon.ico) | Multi-resolution favicon (16, 32, 48, 64, 128 and 256 pixels) |
 | [hermesbaby-monochrome.svg](hermesbaby-monochrome.svg) | Single-ink artwork for monochrome printing, stamps and engraving |
 
 The color master is derived from the organization's previous photographic avatar. All lettering is outlined and the artwork is vector-based. The keyboard is a stylized interpretation of the original typewriter, and the eight distinct characters of HERMESBABY are accentuated in orange.
 
-## Colors
+## Brand palette
+
+The following four colors are normative for the identities of HermesBaby and its official ecosystem projects. Use these exact sRGB hexadecimal values.
 
 | Name | Hex | Role |
 | --- | --- | --- |
-| HermesBaby orange | `#CF6B3B` | Primary casing and accent letters |
-| Highlight orange | `#DC7947` | Casing shoulder and highlights |
-| Ivory | `#F3EEE1` | Keycaps |
-| Keyboard charcoal | `#302D2B` | Recessed keyboard |
-| Metal | `#C6CCCA` | Carriage |
+| HermesBaby orange | `#CF6B3B` | Primary identity color |
+| Ivory | `#F3EEE1` | Secondary surfaces |
+| Charcoal | `#382C29` | Contours and structural elements |
+| Metal | `#C6CCCA` | Optional neutral accent |
+
+Use a transparent background. Project logos and simplified icons shall use only these four source colors; use opacity only for normal rendering and antialiasing. Do not introduce alternative or nearly identical orange tones. Differentiate projects through their own motifs and shapes, not through variations in the shared brand color. Metal is optional, not a required component of every identity.
+
+### Illustration palette
+
+The detailed HermesBaby master illustration is a deliberate exception: it may retain additional local colors for shading, highlights and the depiction of mechanical details. Its dominant casing and accent letters use HermesBaby orange; ivory keycaps, charcoal structural elements and metal carriage tie it to the shared palette. Illustration-only colors are not additional brand colors and shall not be transferred to simplified icons or independent project identities.
+
+Official monochrome variants are likewise exempt from the four-color requirement: they use a single ink color and transparent cutouts.
+
+### Technical asset consistency
+
+The SVG master is the source of the raster logo. Regenerate the PNG when the master changes. The ICO uses the dedicated pixel-aligned SVG for its 16-pixel frame and the simplified SVG for the 32-, 48-, 64-, 128- and 256-pixel frames. Raster antialiasing can naturally produce interpolated colors; the exact four-color constraint applies to the source artwork.
 
 Use official variants instead of recoloring or redrawing the artwork. Retain the proportions, transparent background and legibility of the logo. Use the simplified icon at sizes where the master artwork's detail would be lost. Refer to the organization rather than implying endorsement or affiliation. Derivative project identities require prior written permission from the rights holder.
 
