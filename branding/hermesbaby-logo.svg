@@ -130,7 +130,7 @@
        id="path14" />
     <path
        d="M105 108 H314 Q325 109 331 127 L344 172 Q346 180 345 185 H78 L88 126 Q94 111 105 108 Z"
-       fill="#dc7947"
+       fill="#cf6b3b"
        id="path15" />
     <path
        d="M102 111 H142 M278 111 H317"
@@ -307,7 +307,7 @@
        width="64"
        height="11"
        rx="1.2"
-       fill="#e9e4d5"
+       fill="#f3eee1"
        stroke="#956044"
        stroke-width="1"
        id="rect43" />
@@ -319,7 +319,7 @@
     <!-- Recessed keyboard housing. -->
     <path
        d="M87 184 H330 Q341 184 343 197 L352 278 Q354 288 342 289 H83 Q70 288 72 277 L79 198 Q81 184 87 184 Z"
-       fill="#302d2b"
+       fill="#382c29"
        stroke="#9e4c2b"
        stroke-width="2.5"
        id="path44" />
