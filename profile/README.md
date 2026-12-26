@@ -1,5 +1,7 @@
 # HermesBaby
 
+<img src="../branding/hermesbaby-logo.svg" width="240" alt="HermesBaby organization logo">
+
 The Software and Systems Engineers' Typewriter
 
 Meant to be the authoring environment to get our work done.

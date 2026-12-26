@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <!-- SPDX-FileCopyrightText: 2026 Alexander Mann-Wahrenberg -->
+  <!-- SPDX-License-Identifier: LicenseRef-HermesBaby-Brand-2026-12-26-1 -->
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/">
+      <rdf:Description rdf:about="">
+        <dc:rights>Copyright © 2026 Alexander Mann-Wahrenberg; rights reserved except as granted by the HermesBaby Brand Asset License, version 2026-12-26-1.</dc:rights>
+        <dcterms:license rdf:resource="https://github.com/hermesbaby/.github/blob/main/branding/LICENSE.md"/>
+        <dc:identifier>LicenseRef-HermesBaby-Brand-2026-12-26-1</dc:identifier>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <title id="title">HermesBaby favicon</title>
+  <desc id="desc">The orange portable Hermes Baby typewriter, simplified for small icon sizes.</desc>
+  <g stroke="#382c29" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4">
+    <path d="M17 15H54V21H17Z" fill="#c6ccca"/>
+    <path d="M17 17H10L4 22" fill="none" stroke="#382c29" stroke-width="4"/>
+    <path d="M17 17H10L4 22" fill="none" stroke="#c6ccca" stroke-width="1.6"/>
+    <path d="M19 21H52Q55 21 56 26L61 48Q62 55 56 55H12Q7 55 8 49L12 27Q13 21 19 21Z" fill="#cf6b3b"/>
+    <path d="M18 22H53L56 33H14Z" fill="#dc7947" stroke="none"/>
+    <path d="M28 22H42L48 26Q42 32 35 32Q28 32 22 26Z" fill="#382c29" stroke="none"/>
+    <path d="M29 27L35 30L41 27M35 23V30" fill="none" stroke="#f3eee1" stroke-width="1.7"/>
+    <path d="M15 35H54Q56 35 56 38L58 49Q58 51 55 51H13Q11 51 12 48L13 38Q13 35 15 35Z" fill="#302d2b" stroke="none"/>
+  </g>
+  <g fill="#f3eee1">
+    <rect x="16" y="37" width="6" height="5" rx="1.1"/>
+    <rect x="24" y="37" width="6" height="5" rx="1.1"/>
+    <rect x="32" y="37" width="6" height="5" rx="1.1"/>
+    <rect x="40" y="37" width="6" height="5" rx="1.1"/>
+    <rect x="48" y="37" width="6" height="5" rx="1.1"/>
+    <rect x="15" y="44" width="7" height="5" rx="1.1"/>
+    <rect x="24" y="44" width="22" height="5" rx="1.1"/>
+    <rect x="48" y="44" width="7" height="5" rx="1.1"/>
+  </g>
+</svg>
